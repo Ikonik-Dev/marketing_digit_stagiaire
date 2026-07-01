@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV · Marketing Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Halos d'arrière-plan -->
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb--1"></span>
+    <span class="orb orb--2"></span>
+    <span class="orb orb--3"></span>
+  </div>
+
+  <main class="shell">
+
+    <!-- ================= HERO ================= -->
+    <header class="glass hero reveal">
+      <div class="hero__left">
+        <p class="eyebrow">Marketing digital · Croissance mesurable</p>
+        <h1 class="hero__name">Prénom Nom</h1>
+        <p class="hero__role">
+          Growth marketer à l'intersection de la
+          <span class="hl">stratégie</span>,
+          de l'<span class="hl">exécution</span> et de la
+          <span class="hl">donnée</span>.
+        </p>
+        <p class="hero__pitch">
+          Je relie les objectifs business aux besoins clients, pilote des actions
+          numériques mesurables et améliore en continu la rentabilité à partir des
+          données disponibles.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#contact">Me contacter</a>
+          <a class="btn btn--ghost" href="#" id="printBtn">Télécharger en PDF</a>
+        </div>
+      </div>
+
+      <!-- Signature : mini-courbe de croissance animée -->
+      <div class="hero__chart glass-inset">
+        <div class="chart__head">
+          <span class="chart__label">Croissance pilotée</span>
+          <span class="chart__delta" id="chartDelta">+0%</span>
+        </div>
+        <svg class="growth" viewBox="0 0 260 120" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="var(--accent-2)"/>
+              <stop offset="1" stop-color="var(--accent-1)"/>
+            </linearGradient>
+            <linearGradient id="fillGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="var(--accent-1)" stop-opacity="0.35"/>
+              <stop offset="1" stop-color="var(--accent-1)" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <path id="areaPath" fill="url(#fillGrad)" d=""></path>
+          <path id="linePath" fill="none" stroke="url(#lineGrad)" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" d=""></path>
+          <circle id="dot" r="4" fill="var(--accent-2)"></circle>
+        </svg>
+        <div class="chart__foot">
+          <span>Acquisition</span><span>Conversion</span><span>Fidélisation</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= KPI ================= -->
+    <section class="kpi-grid">
+      <article class="glass kpi reveal">
+        <span class="kpi__num" data-count="42" data-suffix="%">0</span>
+        <span class="kpi__lbl">Taux de conversion moyen amélioré</span>
+      </article>
+      <article class="glass kpi reveal">
+        <span class="kpi__num" data-count="3.8" data-suffix="x" data-decimals="1">0</span>
+        <span class="kpi__lbl">ROAS moyen sur les campagnes pilotées</span>
+      </article>
+      <article class="glass kpi reveal">
+        <span class="kpi__num" data-count="31" data-suffix="%">0</span>
+        <span class="kpi__lbl">Coût d'acquisition réduit en moyenne</span>
+      </article>
+      <article class="glass kpi reveal">
+        <span class="kpi__num" data-count="120" data-suffix="k+">0</span>
+        <span class="kpi__lbl">Leads générés cumulés</span>
+      </article>
+    </section>
+
+    <!-- ================= TROIS VISIONS ================= -->
+    <section class="block reveal">
+      <h2 class="block__title">Trois façons de créer de la croissance</h2>
+      <p class="block__intro">
+        Le métier tient sur trois piliers complémentaires. Selon le contexte, je peux
+        les cumuler (PME, startup) ou me concentrer sur l'un d'eux (grande entreprise, agence).
+      </p>
+      <div class="visions">
+        <article class="glass vision" data-tilt>
+          <span class="vision__tag">01</span>
+          <h3>Stratégique</h3>
+          <p>Choisir les bonnes directions : marchés, segments, proposition de valeur,
+             différenciation et priorisation des investissements.</p>
+          <ul class="chips">
+            <li>Analyse de marché</li><li>Positionnement</li><li>Priorisation</li>
+          </ul>
+        </article>
+        <article class="glass vision" data-tilt>
+          <span class="vision__tag">02</span>
+          <h3>Opérationnelle</h3>
+          <p>Exécuter efficacement : campagnes, contenus, emailing, SEO, réseaux sociaux
+             et publicité, transformés en résultats concrets.</p>
+          <ul class="chips">
+            <li>SEO / SEA</li><li>Contenu</li><li>Email marketing</li>
+          </ul>
+        </article>
+        <article class="glass vision" data-tilt>
+          <span class="vision__tag">03</span>
+          <h3>Performance & données</h3>
+          <p>Optimiser grâce aux données : conversion, coût d'acquisition, ROI, valeur
+             client, dans une logique d'amélioration continue.</p>
+          <ul class="chips">
+            <li>Analytics</li><li>Tests A/B</li><li>Automatisation</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= COMPETENCES ================= -->
+    <section class="block reveal">
+      <h2 class="block__title">Compétences réellement transversales</h2>
+      <div class="skills">
+        <div class="skill" data-level="92">
+          <div class="skill__row"><span>Compréhension client & marché</span><span class="skill__val">0%</span></div>
+          <div class="bar"><i></i></div>
+        </div>
+        <div class="skill" data-level="88">
+          <div class="skill__row"><span>Analyse & culture des données</span><span class="skill__val">0%</span></div>
+          <div class="bar"><i></i></div>
+        </div>
+        <div class="skill" data-level="85">
+          <div class="skill__row"><span>Leviers d'acquisition (SEO/SEA/Social)</span><span class="skill__val">0%</span></div>
+          <div class="bar"><i></i></div>
+        </div>
+        <div class="skill" data-level="80">
+          <div class="skill__row"><span>Optimisation des conversions (CRO)</span><span class="skill__val">0%</span></div>
+          <div class="bar"><i></i></div>
+        </div>
+        <div class="skill" data-level="83">
+          <div class="skill__row"><span>Communication & gestion de projet</span><span class="skill__val">0%</span></div>
+          <div class="bar"><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LEVIERS + OUTILS ================= -->
+    <section class="block two-col reveal">
+      <div class="glass panel">
+        <h2 class="panel__title">Leviers d'acquisition pilotés</h2>
+        <ul class="levers">
+          <li>Référencement naturel (SEO)</li>
+          <li>Publicité moteurs de recherche (SEA)</li>
+          <li>Publicité réseaux sociaux</li>
+          <li>Email marketing</li>
+          <li>Marketing d'influence</li>
+          <li>Partenariats & affiliation</li>
+        </ul>
+      </div>
+      <div class="glass panel">
+        <h2 class="panel__title">Boîte à outils</h2>
+        <ul class="levers levers--tools">
+          <li>Analytics & tableaux de bord</li>
+          <li>CRM & automatisation marketing</li>
+          <li>Plateformes de tests A/B</li>
+          <li>CMS & outils SEO</li>
+          <li>Plateformes publicitaires</li>
+          <li>Emailing & planification social</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= PARCOURS ================= -->
+    <section class="block reveal">
+      <h2 class="block__title">Parcours</h2>
+      <div class="timeline">
+        <div class="glass tl-item">
+          <span class="tl-item__date">2024 — Aujourd'hui</span>
+          <h3>Growth Marketer</h3>
+          <p class="tl-item__org">Startup SaaS</p>
+          <p>Pilotage complet de l'acquisition et de la conversion : réduction du CAC de
+             31 % et amélioration du taux de conversion via une démarche d'expérimentation continue.</p>
+        </div>
+        <div class="glass tl-item">
+          <span class="tl-item__date">2022 — 2024</span>
+          <h3>Chargé·e de marketing digital</h3>
+          <p class="tl-item__org">Agence</p>
+          <p>Conception et exécution de campagnes multicanales pour des clients PME :
+             SEO, SEA, emailing et reporting orienté résultats.</p>
+        </div>
+        <div class="glass tl-item">
+          <span class="tl-item__date">2021 — 2022</span>
+          <h3>Alternance marketing</h3>
+          <p class="tl-item__org">PME e-commerce</p>
+          <p>Première approche généraliste des trois piliers du métier, du contenu à
+             l'analyse des performances.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <footer class="glass contact reveal" id="contact">
+      <div>
+        <h2 class="contact__title">Travaillons ensemble</h2>
+        <p>Disponible pour discuter croissance, données et acquisition.</p>
+      </div>
+      <ul class="contact__links">
+        <li><a href="mailto:prenom.nom@email.com">prenom.nom@email.com</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">Portfolio</a></li>
+      </ul>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
